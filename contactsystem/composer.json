@@ -1,0 +1,17 @@
+{
+    "name": "user/contactsystem",
+    "autoload": {
+        "psr-4": {
+            "User\\Contactsystem\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Abdenigo Stephen",
+            "email": "stephenabdenigo001@gmail.com"
+        }
+    ],
+    "require": {
+        "phpmailer/phpmailer": "^7.1"
+    }
+}
